@@ -185,7 +185,7 @@ export const es: Dictionary = {
     },
     {
       q: "¿Qué tan rápido es el onboarding?",
-      a: "La conexión técnica de la tienda suele ser cuestión de días. El factor limitante es la primera entrada: datos maestros limpios, ASN y una ventana de recepción acordada. Recibe un calendario vinculante tras la primera llamada.",
+      a: "Quien usa JTL queda conectado en una o dos horas. Otras conexiones de tienda suelen ser cuestión de días. El factor limitante es la primera entrada: datos maestros limpios, ASN y una ventana de recepción acordada. Recibe un calendario vinculante tras la primera llamada.",
     },
     {
       q: "¿Solo trabajan para e-commerce?",
