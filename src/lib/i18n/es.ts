@@ -76,6 +76,7 @@ export const es: Dictionary = {
     ],
     shops: [
       "Shopify",
+      "JTL",
       "Shopware",
       "WooCommerce",
       "Magento",
@@ -137,7 +138,7 @@ export const es: Dictionary = {
     {
       n: "01",
       title: "Conexión",
-      text: "Tienda, marketplace o ERP a nuestro WMS. Shopify, Shopware, WooCommerce, Amazon, API a medida: en días, no meses.",
+      text: "Tienda, marketplace o ERP a nuestro WMS. Quien usa JTL queda conectado en una o dos horas. Shopify, Shopware, WooCommerce, Amazon, EDI y API: en días, no meses.",
     },
     {
       n: "02",
@@ -172,7 +173,7 @@ export const es: Dictionary = {
     },
     {
       q: "¿Qué sistemas de tienda pueden conectar?",
-      a: "Shopify, Shopware, WooCommerce, Magento, Amazon y marketplaces habituales. Además, REST y ERP a medida. Devolvemos tracking y stock para que su tienda tenga la verdad del almacén.",
+      a: "Quien trabaja con JTL-Wawi queda conectado en una o dos horas. JTL reúne gestión de mercancías, pedidos de tienda y marketplace, envío, EDI y API. Además, Shopify, Shopware, WooCommerce, Magento, Amazon y marketplaces habituales, más REST y ERP a medida. Devolvemos tracking y stock para que su tienda tenga la verdad del almacén.",
     },
     {
       q: "¿Envían el mismo día?",
@@ -330,6 +331,16 @@ export const es: Dictionary = {
       title: "Onboarding en días, no en trimestres.",
       lead: "Conexión técnica, primer inbound, go-live. Después cada pedido recorre la misma cadena con escáner.",
       imageAlt: "Proceso de fulfillment en el pasillo estrecho de ULD Hamburgo",
+      jtlTitle: "JTL, EDI y API",
+      jtlLead:
+        "Trabajamos con JTL. Quien usa JTL-Wawi queda conectado en una o dos horas. Pedidos, stock y números de envío corren después solos: por la interfaz JTL, por EDI o por API.",
+      jtlItems: [
+        "Gestión de mercancías: artículos, stock, compras y clientes en un sistema",
+        "Pedidos de tienda y marketplace, incluidos Amazon, eBay, Otto y Kaufland",
+        "Envío, tracking y devoluciones de vuelta a JTL",
+        "EDI para el comercio: pedido, albarán, factura",
+        "API REST si su sistema no habla JTL",
+      ],
       needTitle: "Qué necesitamos de usted",
       need: [
         "Datos maestros limpios: medidas, peso, EAN/SKU",

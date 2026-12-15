@@ -76,6 +76,7 @@ export const en: Dictionary = {
     ],
     shops: [
       "Shopify",
+      "JTL",
       "Shopware",
       "WooCommerce",
       "Magento",
@@ -137,7 +138,7 @@ export const en: Dictionary = {
     {
       n: "01",
       title: "Connect",
-      text: "Shop, marketplace or ERP to our WMS. Shopify, Shopware, WooCommerce, Amazon, custom API – in days, not months.",
+      text: "Shop, marketplace or ERP to our WMS. If you use JTL, the connection is done in one to two hours. Shopify, Shopware, WooCommerce, Amazon, EDI and API – in days, not months.",
     },
     {
       n: "02",
@@ -172,7 +173,7 @@ export const en: Dictionary = {
     },
     {
       q: "Which shop systems can you connect?",
-      a: "Shopify, Shopware, WooCommerce, Magento, Amazon and common marketplaces. Plus REST and custom ERP interfaces. We push tracking and stock back so your shop holds the warehouse truth.",
+      a: "If you run JTL-Wawi, the connection is done in one to two hours. JTL covers inventory, shop and marketplace orders, shipping, EDI and API. We also connect Shopify, Shopware, WooCommerce, Magento, Amazon and common marketplaces, plus REST and custom ERP interfaces. We push tracking and stock back so your shop holds the warehouse truth.",
     },
     {
       q: "Do you ship the same day?",
@@ -330,6 +331,16 @@ export const en: Dictionary = {
       title: "Onboarding in days, not quarters.",
       lead: "Technical connection, first inbound, go-live. After that every order runs scan-based through the same chain.",
       imageAlt: "Fulfillment process in the narrow-aisle warehouse at ULD Hamburg",
+      jtlTitle: "JTL, EDI and API",
+      jtlLead:
+        "We work with JTL. If you use JTL-Wawi, the connection is done in one to two hours. Orders, stock and tracking then run automatically – via the JTL interface, EDI or API.",
+      jtlItems: [
+        "Merchandise management: articles, stock, purchasing and customers in one system",
+        "Orders from shop and marketplace, including Amazon, eBay, Otto and Kaufland",
+        "Shipping, tracking and returns written back to JTL",
+        "EDI for retail: order, delivery note, invoice",
+        "REST API when your system does not speak JTL",
+      ],
       needTitle: "What we need from you",
       need: [
         "Clean article master data incl. dimensions, weight, EAN/SKU",

@@ -75,6 +75,7 @@ export const de = {
     ],
     shops: [
       "Shopify",
+      "JTL",
       "Shopware",
       "WooCommerce",
       "Magento",
@@ -136,7 +137,7 @@ export const de = {
     {
       n: "01",
       title: "Anbindung",
-      text: "Shop, Marktplatz oder ERP an unser WMS. Shopify, Shopware, WooCommerce, Amazon, individuelle API – in wenigen Tagen, nicht Monaten.",
+      text: "Shop, Marktplatz oder ERP an unser WMS. Wer JTL nutzt, ist in ein bis zwei Stunden angebunden. Shopify, Shopware, WooCommerce, Amazon, EDI und API – in wenigen Tagen, nicht Monaten.",
     },
     {
       n: "02",
@@ -171,7 +172,7 @@ export const de = {
     },
     {
       q: "Welche Shopsysteme können Sie anbinden?",
-      a: "Shopify, Shopware, WooCommerce, Magento, Amazon und gängige Marktplätze. Darüber hinaus REST- und individuelle ERP-Schnittstellen. Tracking und Bestände spielen wir zurück, damit Ihr Shop die Lagerwahrheit hält.",
+      a: "Wer mit JTL-Wawi arbeitet, ist in ein bis zwei Stunden angebunden. JTL bündelt Warenwirtschaft, Shop- und Marktplatzaufträge, Versand, EDI und API. Daneben Shopify, Shopware, WooCommerce, Magento, Amazon und gängige Marktplätze sowie REST- und individuelle ERP-Schnittstellen. Tracking und Bestände spielen wir zurück, damit Ihr Shop die Lagerwahrheit hält.",
     },
     {
       q: "Versenden Sie noch am selben Tag?",
@@ -331,6 +332,16 @@ export const de = {
       title: "Onboarding in Tagen, nicht Quartalen.",
       lead: "Technische Anbindung, Erstbevorratung, Live-Gang. Danach läuft jede Bestellung scanbasiert durch dieselbe Kette.",
       imageAlt: "Fulfillment-Ablauf im Schmalganglager von ULD Hamburg",
+      jtlTitle: "JTL, EDI und API",
+      jtlLead:
+        "Wir arbeiten mit JTL. Wer JTL-Wawi nutzt, ist in ein bis zwei Stunden angebunden. Bestellungen, Bestände und Sendungsnummern laufen danach automatisch – über die JTL-Schnittstelle, per EDI oder per API.",
+      jtlItems: [
+        "Warenwirtschaft: Artikel, Bestände, Einkauf und Kunden in einem System",
+        "Aufträge aus Shop und Marktplatz, darunter Amazon, eBay, Otto und Kaufland",
+        "Versand, Tracking und Retouren zurück nach JTL",
+        "EDI für den Handel: Bestellung, Lieferschein, Rechnung",
+        "REST-API, wenn Ihr System nicht über JTL spricht",
+      ],
       needTitle: "Was wir von Ihnen brauchen",
       need: [
         "Saubere Artikelstammdaten inkl. Maße, Gewicht, EAN/SKU",

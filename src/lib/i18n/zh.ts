@@ -74,6 +74,7 @@ export const zh: Dictionary = {
     ],
     shops: [
       "Shopify",
+      "JTL",
       "Shopware",
       "WooCommerce",
       "Magento",
@@ -135,7 +136,7 @@ export const zh: Dictionary = {
     {
       n: "01",
       title: "对接",
-      text: "店铺、平台或 ERP 接入我们的 WMS。Shopify、Shopware、WooCommerce、Amazon、定制 API——按天计，而不是按月。",
+      text: "店铺、平台或 ERP 接入我们的 WMS。使用 JTL 的客户，一到两小时即可完成对接。Shopify、Shopware、WooCommerce、Amazon、EDI 与 API——按天计，而不是按月。",
     },
     {
       n: "02",
@@ -170,7 +171,7 @@ export const zh: Dictionary = {
     },
     {
       q: "可以对接哪些店铺系统？",
-      a: "Shopify、Shopware、WooCommerce、Magento、Amazon 及常见平台。另有 REST 与定制 ERP 接口。轨迹与库存回写，让店铺保持仓内真实库存。",
+      a: "使用 JTL-Wawi 的客户，一到两小时即可完成对接。JTL 覆盖进销存、店铺与平台订单、发运、EDI 与 API。此外还有 Shopify、Shopware、WooCommerce、Magento、Amazon 及常见平台，以及 REST 与定制 ERP 接口。轨迹与库存回写，让店铺保持仓内真实库存。",
     },
     {
       q: "当天能发出吗？",
@@ -327,6 +328,16 @@ export const zh: Dictionary = {
       title: "按天对接，而不是按季度。",
       lead: "技术对接、首次入库、上线。之后每笔订单都走同一条扫描链路。",
       imageAlt: "ULD 汉堡窄巷道履约流程",
+      jtlTitle: "JTL、EDI 与 API",
+      jtlLead:
+        "我们使用 JTL。使用 JTL-Wawi 的客户，一到两小时即可完成对接。之后订单、库存和运单号自动流转——通过 JTL 接口、EDI 或 API。",
+      jtlItems: [
+        "进销存：货品、库存、采购与客户集中在一个系统",
+        "店铺与平台订单，包括 Amazon、eBay、Otto 和 Kaufland",
+        "发运、轨迹与退货回写到 JTL",
+        "面向批发的 EDI：订单、送货单、发票",
+        "如果您的系统不走 JTL，可用 REST API",
+      ],
       needTitle: "我们需要您提供",
       need: [
         "干净的货品主数据，含尺寸、重量、EAN/SKU",

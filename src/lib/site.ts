@@ -198,7 +198,7 @@ export const processSteps = [
   {
     n: "01",
     title: "Anbindung",
-    text: "Shop, Marktplatz oder ERP an unser WMS. Shopify, Shopware, WooCommerce, Amazon, individuelle API – in wenigen Tagen, nicht Monaten.",
+    text: "Shop, Marktplatz oder ERP an unser WMS. Wer JTL nutzt, ist in ein bis zwei Stunden angebunden. Shopify, Shopware, WooCommerce, Amazon, EDI und API – in wenigen Tagen, nicht Monaten.",
   },
   {
     n: "02",
@@ -247,6 +247,7 @@ export const usps = [
 ] as const;
 
 export const integrations = [
+  "JTL",
   "Shopify",
   "Shopware",
   "WooCommerce",
@@ -265,7 +266,7 @@ export const faqs = [
   },
   {
     q: "Welche Shopsysteme können Sie anbinden?",
-    a: "Shopify, Shopware, WooCommerce, Magento, Amazon und gängige Marktplätze. Darüber hinaus REST- und individuelle ERP-Schnittstellen. Tracking und Bestände spielen wir zurück, damit Ihr Shop die Lagerwahrheit hält.",
+    a: "Wer mit JTL-Wawi arbeitet, ist in ein bis zwei Stunden angebunden. JTL bündelt Warenwirtschaft, Shop- und Marktplatzaufträge, Versand, EDI und API. Daneben Shopify, Shopware, WooCommerce, Magento, Amazon und gängige Marktplätze sowie REST- und individuelle ERP-Schnittstellen. Tracking und Bestände spielen wir zurück, damit Ihr Shop die Lagerwahrheit hält.",
   },
   {
     q: "Versenden Sie noch am selben Tag?",
@@ -303,6 +304,7 @@ export const volumes = [
 
 export const shopSystems = [
   "Shopify",
+  "JTL",
   "Shopware",
   "WooCommerce",
   "Magento",

@@ -54,6 +54,24 @@ function Ablauf() {
 
           <div className="mt-16">
             <BrandBox size="lg">
+              <div className="bg-paper p-8 md:p-10">
+                <h2 className="font-display text-3xl font-bold tracking-tight text-navy">
+                  {p.jtlTitle}
+                </h2>
+                <p className="mt-4 text-lg leading-relaxed text-muted">{p.jtlLead}</p>
+                <ul className="mt-6 space-y-2 text-[0.95rem] leading-relaxed text-navy">
+                  {p.jtlItems.map((item) => (
+                    <li key={item} className="border-l-2 border-crimson pl-3">
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </BrandBox>
+          </div>
+
+          <div className="mt-16">
+            <BrandBox size="lg">
               <AiImage
                 src="/images/ops-manager.jpg?v=4"
                 alt={p.teamAlt}
