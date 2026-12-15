@@ -1,5 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { ArrowRight, Check } from "lucide-react";
+import { AiImage } from "@/components/ai-image";
 import { BrandBox } from "@/components/brand-box";
 import { Breadcrumb } from "@/components/breadcrumb";
 import { buttonVariants } from "@/components/ui/button";
@@ -27,10 +28,12 @@ function ServicePage() {
   return (
     <main>
       <section className="relative min-h-[70svh] overflow-hidden bg-navy-mid text-cream">
-        <img
+        <AiImage
+          fill
           src={meta.image}
           alt={service.imageAlt}
-          className="absolute inset-0 size-full object-cover"
+          loading="eager"
+          fetchPriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-navy-mid via-navy-mid/70 to-navy/30" />
         <div className="absolute inset-0 bg-gradient-to-t from-navy-mid via-navy/40 to-navy/25" />

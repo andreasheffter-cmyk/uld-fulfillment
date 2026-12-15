@@ -31,6 +31,13 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     document.documentElement.lang = localeMeta[locale].html;
     document.documentElement.classList.toggle("locale-zh", locale === "zh");
+    if (locale !== "zh" || document.getElementById("font-noto-sc")) return;
+    const link = document.createElement("link");
+    link.id = "font-noto-sc";
+    link.rel = "stylesheet";
+    link.href =
+      "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700&display=swap";
+    document.head.appendChild(link);
   }, [locale]);
 
   const setLocale = useCallback((next: Locale) => {

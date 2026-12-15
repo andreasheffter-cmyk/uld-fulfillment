@@ -1,3 +1,4 @@
+import { AiImage } from "@/components/ai-image";
 import { Breadcrumb, type Crumb } from "@/components/breadcrumb";
 
 export function PageHero({
@@ -19,10 +20,12 @@ export function PageHero({
     <section className="relative overflow-hidden bg-navy-mid pt-32 pb-16 text-cream md:pt-40 md:pb-24">
       {image ? (
         <>
-          <img
+          <AiImage
+            fill
             src={image}
             alt={imageAlt}
-            className="absolute inset-0 size-full object-cover"
+            loading="eager"
+            fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-navy-mid via-navy-mid/75 to-navy/35" />
           <div className="absolute inset-0 bg-gradient-to-t from-navy-mid/90 via-transparent to-navy-mid/40" />
