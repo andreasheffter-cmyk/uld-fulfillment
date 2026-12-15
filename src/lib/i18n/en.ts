@@ -185,7 +185,7 @@ export const en: Dictionary = {
     },
     {
       q: "How fast is onboarding?",
-      a: "If you use JTL, the connection is done in one to two hours. Other shop connections often take only a few days. The limiter is the first inbound: clean master data, ASN and an agreed receiving window. You get a binding timeline after the first call.",
+      a: "If you use JTL, the connection is done in one to two hours. Other connections often take only a few days. The limiter is the first inbound: clean master data, ASN and an agreed receiving window. You get a binding timeline after the first call.",
     },
     {
       q: "Do you only work for e-commerce?",

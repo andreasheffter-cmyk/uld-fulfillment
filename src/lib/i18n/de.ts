@@ -184,7 +184,7 @@ export const de = {
     },
     {
       q: "Wie schnell ist das Onboarding?",
-      a: "Wer JTL nutzt, ist in ein bis zwei Stunden angebunden. Andere Shop-Anbindungen dauern oft nur wenige Tage. Der begrenzende Faktor ist die physische Erstbevorratung: saubere Artikelstammdaten, ASN und ein abgestimmtes Wareneingangsfenster. Einen verbindlichen Zeitplan erhalten Sie nach dem Erstgespräch.",
+      a: "Wer JTL nutzt, ist in ein bis zwei Stunden angebunden. Andere Anbindungen dauern oft nur wenige Tage. Der begrenzende Faktor ist die physische Erstbevorratung: saubere Artikelstammdaten, ASN und ein abgestimmtes Wareneingangsfenster. Einen verbindlichen Zeitplan erhalten Sie nach dem Erstgespräch.",
     },
     {
       q: "Arbeiten Sie nur für E-Commerce?",
